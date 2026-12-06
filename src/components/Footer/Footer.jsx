@@ -30,6 +30,7 @@ export default function Footer() {
         <li>Legal Notices</li>
         <li>Cookie Preferences</li>
         <li>Corporate Information</li>
+        <li>Corporate Information</li>
         <li>Contact Us</li>
         <li>Contact Us</li>
       </ul>
