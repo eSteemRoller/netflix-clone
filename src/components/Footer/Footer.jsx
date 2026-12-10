@@ -29,6 +29,7 @@ export default function Footer() {
         <li>Privacy</li>
         <li>Legal Notices</li>
         <li>Cookie Preferences</li>
+        <li>Cookie Preferences</li>
         <li>Corporate Information</li>
         <li>Corporate Information</li>
         <li>Contact Us</li>
