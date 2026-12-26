@@ -26,6 +26,7 @@ export default function Footer() {
         <li>Investor Relations</li>
         <li>Jobs</li>
         <li>Terms of Use</li>
+        <li>Terms of Use</li>
         <li>Privacy</li>
         <li>Privacy</li>
         <li>Legal Notices</li>
